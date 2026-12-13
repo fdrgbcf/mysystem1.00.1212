@@ -1,0 +1,15 @@
+s_help      db 'help',0
+s_system    db 'system',0
+s_ver       db 'ver',0
+s_info      db 'info',0
+s_mem       db 'mem',0
+s_echo      db 'echo',0
+s_cls       db 'cls',0
+s_clear     db 'clear',0
+s_music     db 'music',0
+s_about     db 'about',0
+s_test      db 'test',0
+s_restart   db 'restart',0
+s_shutdown  db 'shutdown',0
+s_mode      db 'mode',0
+s_exit      db 'exit',0
